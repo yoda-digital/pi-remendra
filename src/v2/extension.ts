@@ -638,7 +638,9 @@ export function installV2(pi: ExtensionAPI, providedClient?: MemoryClient): void
   pi.on("before_agent_start", async (event, ctx) => {
     learner?.cancel();
     cueController?.abort();
-    query = event.prompt.slice(0, 12000);
+    query = (
+      event.messageType === "user" ? event.prompt : messageText(event.message.content)
+    ).slice(0, 12000);
     try {
       await refresh(ctx);
     } catch (error) {

@@ -1490,7 +1490,7 @@ function installV2(pi, providedClient) {
   pi.on("before_agent_start", async (event, ctx) => {
     learner?.cancel();
     cueController?.abort();
-    query = event.prompt.slice(0, 12e3);
+    query = (event.messageType === "user" ? event.prompt : messageText(event.message.content)).slice(0, 12e3);
     try {
       await refresh(ctx);
     } catch (error) {
