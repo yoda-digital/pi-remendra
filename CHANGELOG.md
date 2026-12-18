@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.3.1] - 2026-12-18
+
+Pins Pi 1.10 as the development and test target and fixes the one API change between Pi 1.1 and 1.10.
+
+### Fixed
+
+- **Pi 1.10 compatibility.** `before_agent_start` became a union event: user prompts carry `prompt`, custom-message runs carry `message`. Remendra read `prompt` unconditionally, so a run started by a custom message threw and skipped memory compilation for the turn. It now takes `prompt` on the user side and falls back to the custom message text. Everything else it touches (all registered hooks, tool and command registration, session entries, model completion options) verified identical against the 1.10.0 typings: clean typecheck, 188 unit tests, both SDK smoke modes, and live `pi -p` runs on Pi 1.10.0 (remember, packet injection, recall).
+
+### Changed
+
+- **Dependency pins.** Pi dev dependencies 1.1.0 → 1.10.0; peer ranges unchanged (`*`). Tested-on notes now say Pi 1.10.0 and the current test count.
+
 ## [2.3.0] - 2026-10-11
 
 Closes the gaps left in 2.2.0, each measured against the real Qwen 3.x and embeddinggemma setup it was found on.

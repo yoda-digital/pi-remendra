@@ -156,9 +156,9 @@ There are 50+ memory extensions for Pi. Here is an honest comparison with the mo
 
 ## Tested on
 
-Linux, Windows, macOS · Node 22+ (Node 24 uses built-in SQLite; Node 22 uses `better-sqlite3`) · Pi 1.1. CI runs the full test suite on all three platforms.
+Linux, Windows, macOS · Node 22+ (Node 24 uses built-in SQLite; Node 22 uses `better-sqlite3`) · Pi 1.10.0. CI runs the full test suite on all three platforms.
 
-152 tests across 11 files: store operations, compilation, observer parsing, worker lifecycle, embeddings, cross-platform paths, concurrent SQLite access, sustained growth (2000+ claims), token estimation accuracy, and secret redaction patterns.
+188 tests across 11 files: store operations, compilation, observer parsing, worker lifecycle, embeddings, cross-platform paths, concurrent SQLite access, sustained growth (2000+ claims), token estimation accuracy, and secret redaction patterns.
 
 The [validation document](docs/validation.md) is the honest accounting of what has been tested and what has not.
 

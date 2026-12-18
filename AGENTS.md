@@ -2,7 +2,7 @@
 
 ## Remendra v2
 
-The default entry exports `src/v2/extension.ts`; the package loads `dist/index.js`. Public identifiers: `/remendra`, `remendra-memory`, `PI_REMENDRA_*`, `~/.pi/agent/pi-remendra/v2/`. Uses Pi 1.1 hooks, the native model registry, and a SQLite worker. Defaults in `src/v2/config.ts`; contracts in `src/v2/types.ts`. Node 24.
+The default entry exports `src/v2/extension.ts`; the package loads `dist/index.js`. Public identifiers: `/remendra`, `remendra-memory`, `PI_REMENDRA_*`, `~/.pi/agent/pi-remendra/v2/`. Uses Pi 1.10 hooks, the native model registry, and a SQLite worker. Defaults in `src/v2/config.ts`; contracts in `src/v2/types.ts`. Node 22+.
 
 `dist/` is committed because Pi installs Git packages without devDependencies. Rebuild and commit after source changes.
 
